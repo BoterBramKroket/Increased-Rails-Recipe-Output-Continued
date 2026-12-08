@@ -1,7 +1,7 @@
 {
   "pack": {
-    "description": "Increased Rails Recipe Output Continued. Original made by greenclawer.",
+    "description": "Increases the amount of rails you get when crafting.",
     "min_format": [121, 0],
-    "max_format": [121, 0]
+    "max_format": [129, 0]
   }
 }
